@@ -6,7 +6,7 @@ import dev.hybridlabs.skies.Constants
 import dev.hybridlabs.skies.entity.skies.PelicanEntity
 import net.minecraft.resources.Identifier
 
-class PelicanEntityModel : BaseFlyingAnimalEntityModel<PelicanEntity>("hybrid_birds", "pelican") {
+class PelicanEntityModel : BaseFlyingAnimalEntityModel<PelicanEntity>(Constants.MOD_ID, "pelican") {
     override fun getModelResource(renderState: GeoRenderState): Identifier {
         return Identifier.fromNamespaceAndPath(Constants.MOD_ID, "entity/pelican/pelican")
     }

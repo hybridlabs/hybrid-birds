@@ -6,7 +6,7 @@ import dev.hybridlabs.skies.Constants
 import dev.hybridlabs.skies.entity.skies.SeagullEntity
 import net.minecraft.resources.Identifier
 
-class SeagullEntityModel : BaseFlyingAnimalEntityModel<SeagullEntity>("hybrid_birds", "seagull") {
+class SeagullEntityModel : BaseFlyingAnimalEntityModel<SeagullEntity>(Constants.MOD_ID, "seagull") {
     override fun getModelResource(renderState: GeoRenderState): Identifier {
         return Identifier.fromNamespaceAndPath(Constants.MOD_ID, "entity/seagull/seagull")
     }

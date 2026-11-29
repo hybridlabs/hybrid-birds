@@ -7,7 +7,7 @@ import net.minecraft.resources.Identifier
 import software.bernie.geckolib.constant.dataticket.DataTicket
 import software.bernie.geckolib.renderer.base.GeoRenderState
 
-class TurkeyEntityModel : BaseFlyingAnimalEntityModel<TurkeyEntity>("hybrid_birds", "turkey") {
+class TurkeyEntityModel : BaseFlyingAnimalEntityModel<TurkeyEntity>(Constants.MOD_ID, "turkey") {
 
     override fun addAdditionalStateData(
         animatable: TurkeyEntity,
