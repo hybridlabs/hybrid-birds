@@ -142,7 +142,7 @@ class RoosterEntity(entityType: EntityType<out RoosterEntity>, world: Level) :
     // endregion
 
     override fun getBreedOffspring(serverLevel: ServerLevel, ageableMob: AgeableMob): AgeableMob? {
-        return EntityType.CHICKEN.create(serverLevel)
+        return null
     }
 
     companion object {
