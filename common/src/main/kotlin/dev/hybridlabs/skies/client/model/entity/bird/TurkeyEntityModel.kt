@@ -5,7 +5,7 @@ import dev.hybridlabs.skies.entity.bird.TurkeyEntity
 import dev.hybridlabs.hapi.client.model.entity.flying.BaseFlyingAnimalEntityModel
 import net.minecraft.resources.ResourceLocation
 
-class TurkeyEntityModel : BaseFlyingAnimalEntityModel<TurkeyEntity>("hybrid_birds", "turkey") {
+class TurkeyEntityModel : BaseFlyingAnimalEntityModel<TurkeyEntity>(Constants.MOD_ID, "turkey") {
 
     private val BABY_MODEL = ResourceLocation(Constants.MOD_ID, "geo/entity/turkey/baby_turkey.geo.json")
     private val NORMAL_MODEL = ResourceLocation(Constants.MOD_ID, "geo/entity/turkey/turkey.geo.json")

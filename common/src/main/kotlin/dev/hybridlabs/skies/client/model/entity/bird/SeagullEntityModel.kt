@@ -5,7 +5,7 @@ import dev.hybridlabs.skies.entity.bird.SeagullEntity
 import dev.hybridlabs.hapi.client.model.entity.flying.BaseFlyingAnimalEntityModel
 import net.minecraft.resources.ResourceLocation
 
-class SeagullEntityModel : BaseFlyingAnimalEntityModel<SeagullEntity>("hybrid_birds", "seagull") {
+class SeagullEntityModel : BaseFlyingAnimalEntityModel<SeagullEntity>(Constants.MOD_ID, "seagull") {
 
     override fun getModelResource(animatable: SeagullEntity): ResourceLocation {
         return ResourceLocation(Constants.MOD_ID, "geo/entity/seagull/seagull.geo.json")

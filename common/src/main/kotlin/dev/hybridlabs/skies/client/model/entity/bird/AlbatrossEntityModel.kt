@@ -5,7 +5,7 @@ import dev.hybridlabs.skies.entity.bird.AlbatrossEntity
 import dev.hybridlabs.hapi.client.model.entity.flying.BaseFlyingAnimalEntityModel
 import net.minecraft.resources.ResourceLocation
 
-class AlbatrossEntityModel : BaseFlyingAnimalEntityModel<AlbatrossEntity>("hybrid_birds", "albatross") {
+class AlbatrossEntityModel : BaseFlyingAnimalEntityModel<AlbatrossEntity>(Constants.MOD_ID, "albatross") {
 
     override fun getModelResource(animatable: AlbatrossEntity): ResourceLocation {
         return ResourceLocation(Constants.MOD_ID, "geo/entity/albatross/albatross.geo.json")

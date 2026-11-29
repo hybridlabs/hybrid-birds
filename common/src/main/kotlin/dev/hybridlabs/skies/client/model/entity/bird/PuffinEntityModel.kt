@@ -5,7 +5,7 @@ import dev.hybridlabs.skies.entity.bird.PuffinEntity
 import dev.hybridlabs.hapi.client.model.entity.flying.BaseFlyingAnimalEntityModel
 import net.minecraft.resources.ResourceLocation
 
-class PuffinEntityModel : BaseFlyingAnimalEntityModel<PuffinEntity>("hybrid_birds", "puffin") {
+class PuffinEntityModel : BaseFlyingAnimalEntityModel<PuffinEntity>(Constants.MOD_ID, "puffin") {
 
     override fun getModelResource(animatable: PuffinEntity): ResourceLocation {
         return ResourceLocation(Constants.MOD_ID, "geo/entity/puffin/puffin.geo.json")
