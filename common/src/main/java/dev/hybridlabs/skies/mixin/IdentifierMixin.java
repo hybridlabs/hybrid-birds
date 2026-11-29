@@ -22,7 +22,7 @@ public class IdentifierMixin {
     @Inject(method = "<init>(Ljava/lang/String;Ljava/lang/String;)V", at = @At("TAIL"))
     private void onInit(String namespace, String path, CallbackInfo ci) {
         // because DFU can suck my-
-        if (Objects.equals(namespace, "hybrid-birds") || Objects.equals(namespace, "hybrid_birds")) {
+        if (Objects.equals(namespace, "hybrid-birds") || Objects.equals(namespace, Constants.MOD_ID)) {
             this.namespace = Constants.MOD_ID;
         }
     }

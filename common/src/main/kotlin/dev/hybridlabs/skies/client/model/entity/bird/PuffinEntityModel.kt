@@ -6,7 +6,7 @@ import dev.hybridlabs.skies.Constants
 import dev.hybridlabs.skies.entity.skies.PuffinEntity
 import net.minecraft.resources.Identifier
 
-class PuffinEntityModel : BaseFlyingAnimalEntityModel<PuffinEntity>("hybrid_birds", "puffin") {
+class PuffinEntityModel : BaseFlyingAnimalEntityModel<PuffinEntity>(Constants.MOD_ID, "puffin") {
     override fun getModelResource(renderState: GeoRenderState): Identifier {
         return Identifier.fromNamespaceAndPath(Constants.MOD_ID, "entity/puffin/puffin")
     }
