@@ -5,7 +5,7 @@ import dev.hybridlabs.skies.Constants
 import dev.hybridlabs.skies.entity.skies.PelicanEntity
 import net.minecraft.resources.ResourceLocation
 
-class PelicanEntityModel : BaseFlyingAnimalEntityModel<PelicanEntity>("hybrid_birds", "pelican") {
+class PelicanEntityModel : BaseFlyingAnimalEntityModel<PelicanEntity>(Constants.MOD_ID, "pelican") {
     override fun getModelResource(animatable: PelicanEntity): ResourceLocation {
         return ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "geo/entity/pelican/pelican.geo.json")
     }

@@ -5,7 +5,7 @@ import dev.hybridlabs.skies.Constants
 import dev.hybridlabs.skies.entity.skies.RoosterEntity
 import net.minecraft.resources.ResourceLocation
 
-class RoosterEntityModel : BaseFlyingAnimalEntityModel<RoosterEntity>("hybrid_birds", "rooster") {
+class RoosterEntityModel : BaseFlyingAnimalEntityModel<RoosterEntity>(Constants.MOD_ID, "rooster") {
 
     override fun getModelResource(animatable: RoosterEntity): ResourceLocation {
         return ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "geo/entity/rooster/rooster.geo.json")
