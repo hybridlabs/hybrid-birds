@@ -66,15 +66,20 @@ class GuineaFowlEntity(entityType: EntityType<out GuineaFowlEntity>, world: Leve
     override fun spawnChildFromBreeding(level: ServerLevel, mate: BaseFlyingAnimal) {
         val babyCount = 1 + random.nextInt(4)
 
+        this.setPersistenceRequired()
+        mate.setPersistenceRequired()
+
         repeat(babyCount) {
             val passiveEntity = this.getBreedOffspring(level, mate)
             if (passiveEntity != null) {
+                passiveEntity.setPersistenceRequired()
                 passiveEntity.isBaby = true
                 passiveEntity.moveTo(this.x, this.y, this.z, 0.0f, 0.0f)
-                this.finalizeSpawnChildFromBreeding(level, mate)
                 level.addFreshEntityWithPassengers(passiveEntity)
             }
         }
+
+        this.finalizeSpawnChildFromBreeding(level, mate)
     }
 
     override fun isFood(stack: ItemStack): Boolean {
