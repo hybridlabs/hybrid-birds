@@ -62,7 +62,7 @@ class PuffinEntity(type: EntityType<out PuffinEntity>, world: Level) :
     }
 
     override fun getBreedOffspring(serverLevel: ServerLevel, ageableMob: AgeableMob): PuffinEntity? {
-        return HSEntityTypes.PUFFIN.get().create(serverLevel, EntitySpawnReason.BREEDING)
+        return null
     }
 
     override fun getAmbientSound(): SoundEvent {
