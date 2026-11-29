@@ -5,6 +5,7 @@
   "minVersion": "0.8.5",
   "refmap": "hybrid_birds.refmap.json",
   "mixins": [
+    "BaseFlyingAnimalMixin",
     "ChickenEntityMixin",
     "OcelotEntityMixin",
     "EggEntityMixin",
