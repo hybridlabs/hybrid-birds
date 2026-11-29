@@ -39,6 +39,10 @@ public abstract class EggEntityMixin extends ThrowableItemProjectile {
                     Entity childEntity = childType.create(world, EntitySpawnReason.TRIGGERED);
                     if (childEntity instanceof AgeableMob passiveChildEntity) {
                         passiveChildEntity.setAge(-24000);
+                        // Hatched mod birds are player-owned, so they must not be culled by the distance-despawn check.
+                        if (this.getItem().getItem() instanceof CustomEggItem) {
+                            passiveChildEntity.setPersistenceRequired();
+                        }
                     }
                     if (childEntity != null) {
                         childEntity.snapTo(this.getX(), this.getY(), this.getZ(), this.getYRot(), 0.0F);
