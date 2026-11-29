@@ -68,7 +68,7 @@ class SeagullEntity(type: EntityType<out SeagullEntity>, world: Level) :
     }
 
     override fun getBreedOffspring(serverLevel: ServerLevel, ageableMob: AgeableMob): SeagullEntity? {
-        return HSEntityTypes.SEAGULL.get().create(serverLevel, EntitySpawnReason.BREEDING)
+        return null
     }
 
     override fun getAmbientSound(): SoundEvent {

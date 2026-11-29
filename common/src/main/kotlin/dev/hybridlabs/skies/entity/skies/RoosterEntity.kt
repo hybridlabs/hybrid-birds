@@ -62,7 +62,7 @@ class RoosterEntity(entityType: EntityType<out RoosterEntity>, world: Level) :
     }
 
     override fun getBreedOffspring(serverLevel: ServerLevel, ageableMob: AgeableMob): AgeableMob? {
-        return EntityType.CHICKEN.create(serverLevel, EntitySpawnReason.BREEDING)
+        return null
     }
 
     override fun mobInteract(player: Player, hand: InteractionHand): InteractionResult {

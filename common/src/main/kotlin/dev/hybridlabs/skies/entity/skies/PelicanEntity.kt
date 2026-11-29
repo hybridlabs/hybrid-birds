@@ -62,7 +62,7 @@ class PelicanEntity(type: EntityType<out PelicanEntity>, world: Level) :
     }
 
     override fun getBreedOffspring(serverLevel: ServerLevel, ageableMob: AgeableMob): PelicanEntity? {
-        return HSEntityTypes.PELICAN.get().create(serverLevel, EntitySpawnReason.BREEDING)
+        return null
     }
 
     override fun getAmbientSound(): SoundEvent {

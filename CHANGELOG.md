@@ -7,13 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- Fixed a client crash when a baby puffin is rendered. Baby albatrosses, pelicans and seagulls now use their adult model and texture instead of a missing one.
+- Baby variants were removed from the rooster, puffin, albatross, pelican and seagull. Spawn eggs and commands can no longer create babies of these birds, which fixes the client crash when a baby puffin was rendered.
 - Bred, hatched and spawn-egg birds are now flagged persistent, so they no longer disappear after you leave and return.
 - Guinea fowl breeding now actually produces the documented one to four keets instead of always one.
 
 ### Developer notes
 
 - All birds share the distance-despawn check in `BaseFlyingAnimal`. Spawn-egg birds were not marked persistent, so `BaseFlyingAnimalMixin` now does that for every bird species.
+- Rooster, puffin, albatross, pelican and seagull now return no breed offspring, so spawn eggs cannot create babies for species without a baby model.
 - The guinea fowl breeding override used the vanilla `Animal` signature, which `FlyingAnimalBreedGoal` never calls, so the multi-keet code was dead. It now overrides the `BaseFlyingAnimal` overload and marks every keet persistent.
 - Hatched custom eggs mark the chick persistent in `EggEntityMixin`; this covers every bird egg added by the mod, not just guinea fowl.
 
