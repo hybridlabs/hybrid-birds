@@ -13,7 +13,6 @@ import net.minecraft.world.damagesource.DamageSource
 import net.minecraft.world.entity.AgeableMob
 import net.minecraft.world.entity.EntitySpawnReason
 import net.minecraft.world.entity.EntityType
-import net.minecraft.world.entity.animal.Animal
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier
 import net.minecraft.world.entity.ai.attributes.Attributes
 import net.minecraft.world.entity.ai.goal.TemptGoal
@@ -66,18 +65,23 @@ class GuineaFowlEntity(entityType: EntityType<out GuineaFowlEntity>, world: Leve
         return HSEntityTypes.GUINEA_FOWL.get().create(serverLevel, EntitySpawnReason.BREEDING)
     }
 
-    override fun spawnChildFromBreeding(level: ServerLevel, mate: Animal) {
+    override fun spawnChildFromBreeding(level: ServerLevel, mate: BaseFlyingAnimal) {
         val babyCount = 1 + random.nextInt(4)
+
+        this.setPersistenceRequired()
+        mate.setPersistenceRequired()
 
         repeat(babyCount) {
             val passiveEntity = this.getBreedOffspring(level, mate)
             if (passiveEntity != null) {
+                passiveEntity.setPersistenceRequired()
                 passiveEntity.isBaby = true
                 passiveEntity.snapTo(this.x, this.y, this.z, 0.0f, 0.0f)
-                this.finalizeSpawnChildFromBreeding(level, mate, passiveEntity)
                 level.addFreshEntityWithPassengers(passiveEntity)
             }
         }
+
+        this.finalizeSpawnChildFromBreeding(level, mate)
     }
 
     override fun isFood(stack: ItemStack): Boolean {
