@@ -66,7 +66,7 @@ class AlbatrossEntity(type: EntityType<out AlbatrossEntity>, world: Level) :
     }
 
     override fun getBreedOffspring(serverLevel: ServerLevel, ageableMob: AgeableMob): AlbatrossEntity? {
-        return HSEntityTypes.ALBATROSS.get().create(serverLevel)
+        return null
     }
 
     override fun getAmbientSound(): SoundEvent {
